@@ -1,4 +1,4 @@
-// Tic Tac Toe - two-player local
+
 
 const cells = Array.from(document.querySelectorAll('.cell'));
 const statusEl = document.getElementById('status');
@@ -106,6 +106,6 @@ cells.forEach(cell => cell.addEventListener('click', handleClick));
 btnNew.addEventListener('click', newGame);
 btnReset.addEventListener('click', resetAll);
 
-// initial render
 renderScores();
 setStatus('Player ❌ X’s turn');
+
